@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trampstamp drop campaign</title>
+<meta name="description" content="An animated one-page campaign website for a limited-edition airbrush iPhone case drop called Trampstamp by Camair Cases. Black and hot pink Y2K styling with tribal tattoo art, a scrolling marquee, mood board, target audience photo strip, marketing goals and a pre-drop content timeline with a countdown. A mock marketing campaign portfolio piece.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Syncopate:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.1/300.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.1/400.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.1/700.css" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#f6dff0;--pink:#ff9fe0;--hot:#ff2fa6;--deep:#3a0a2a;--mute:#c9a6bd}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 "Open Sauce One",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:400;line-height:1.05}
+.dsp{font-family:Orbitron,system-ui,sans-serif;font-weight:700;text-transform:uppercase;color:var(--pink)}
+.wide{font-family:Syncopate,system-ui,sans-serif!important;font-weight:700}
+.scr{font-family:"Great Vibes",cursive;color:var(--pink);font-weight:400}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.glit{background:linear-gradient(100deg,var(--pink) 20%,#fff 40%,var(--hot) 55%,var(--pink) 75%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.82);backdrop-filter:blur(10px);border-bottom:1px solid #2a0f22}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-family:Orbitron,sans-serif;font-weight:700;color:var(--pink);font-size:15px;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+nav a{color:var(--mute);text-decoration:none;font-size:14px;white-space:nowrap;padding:12px 0;transition:color .2s}
+nav a:hover,nav a:focus-visible{color:var(--pink)}
+@media(max-width:700px){nav b{display:none}}
+</style>
+<nav><div class="wrap"><b>Camair Cases</b><div class="links"><a href="#overview">Overview</a><a href="#direction">Creative direction</a><a href="#audience">Audience</a><a href="#goals">Goals</a><a href="#timeline">Timeline</a></div></div></nav>
+
+<style>
+.hero{position:relative;background:#000;overflow:hidden;min-height:calc(100svh - 60px);display:flex;flex-direction:column;justify-content:center;padding:clamp(16px,2.5vw,32px) 0}
+.band{position:absolute;inset:0;overflow:hidden}
+.band .bg{position:absolute;inset:-4%;pointer-events:none;background:#000}
+@keyframes htd{to{transform:scale(1.06) translate(-1%,1%)}}
+@keyframes haze{50%{transform:translate(-3%,2%) scale(1.06)}100%{transform:translate(3%,-2%) rotate(4deg) scale(1.1)}}
+
+.band .glow{position:absolute;left:50%;top:44%;width:60%;height:70%;translate:-50% -50%;background:radial-gradient(closest-side,rgba(255,47,166,.55),transparent);mix-blend-mode:screen;z-index:1;animation:beat 3.2s ease-in-out infinite}
+@keyframes beat{50%{opacity:.35;scale:1.12}}
+.band .ink{position:absolute;z-index:1;width:clamp(140px,22vw,320px);mix-blend-mode:screen;opacity:.55;pointer-events:none;animation:inkf 8s ease-in-out infinite alternate}
+.band .ink{aspect-ratio:372/140;container-type:inline-size;width:clamp(180px,28vw,400px)}
+.band .ink img{position:absolute;left:50%;top:50%;width:auto;max-width:none;height:100cqw;translate:-50% -50%;rotate:-90deg}
+.band .ink.l{left:-3%;top:42%;rotate:-8deg}
+.band .ink.r{right:-3%;top:42%;rotate:8deg;scale:-1 1}
+@keyframes inkf{to{transform:translateY(-20px) scale(1.06)}}
+.band .star{pointer-events:none}
+#ttl .glit{filter:drop-shadow(0 0 18px rgba(255,47,166,.45))}
+.hero h1 .tsc{font-family:"Great Vibes",cursive;text-transform:none;font-weight:400;font-size:1.6em;line-height:.8;letter-spacing:0;padding:.3em .35em .35em;margin:-.3em -.25em -.35em}
+@media(max-width:700px){.band .ink{opacity:.3}}
+.hero .duo{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:clamp(24px,6vw,96px);padding-inline:16px}
+.hero .duo>p{position:relative;z-index:2;margin:0;width:min(230px,70%);color:var(--pink);font:400 clamp(14px,1.5vw,20px)/1.2 "Open Sauce One",sans-serif}
+.band .by{position:absolute;z-index:2;right:clamp(16px,2.5vw,40px);bottom:clamp(14px,3vw,40px);margin:0;font-size:clamp(40px,6vw,96px);line-height:1;text-shadow:0 0 24px rgba(255,47,166,.6)}
+.hero h1{position:relative;z-index:2;text-align:center;font-size:clamp(28px,5.4vw,78px);line-height:1.05;padding:clamp(8px,1.5vw,20px) 16px clamp(14px,2vw,28px)}
+.hero h1 span{display:inline-block;opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.hero h1.in span{opacity:1;transform:none}
+.hero h1 .brand{font-size:.48em;letter-spacing:.22em;color:#fff;margin-bottom:.35em}
+.star{position:absolute;z-index:3;width:38px;aspect-ratio:1;background:var(--pink);clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);animation:twk 2.6s ease-in-out infinite}
+@keyframes twk{0%,100%{transform:scale(.4) rotate(0);opacity:.3}50%{transform:scale(1) rotate(45deg);opacity:1}}
+.cta{display:none}
+
+.hero .cw{position:relative;z-index:2;flex:none;display:grid;place-items:center;transition:translate .4s ease-out}
+.hero .cw::after{content:"";position:absolute;width:130%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(255,47,166,.5),transparent);animation:beat 3.2s ease-in-out infinite;z-index:-1}
+@keyframes spin{to{rotate:360deg}}
+.hero .cw:hover .case{filter:drop-shadow(0 20px 50px rgba(255,47,166,.85)) brightness(1.08)}
+.band .ink{transition:translate .5s ease-out}
+.hero .case{position:relative;z-index:2;flex:none;width:min(200px,19vw);margin:0;filter:drop-shadow(0 20px 40px rgba(255,47,166,.5));animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-16px) rotate(-4deg)}}
+@media(max-width:700px){.hero .case{width:min(170px,45vw)}}
+@media(max-width:700px){.hero .duo{flex-direction:column;gap:20px}.hero .duo>p{width:min(260px,85%)}}
+</style>
+<header class="hero">
+  <div class="band">
+    <div class="bg"></div>
+    <div class="ink l"><img src="a/tribal.webp" alt=""></div><div class="ink r"><img src="a/tribal.webp" alt=""></div>
+    
+  </div>
+     <h1 class="dsp" id="ttl">Camair Cases “Trampstamp” Drop Marketing</h1>
+     <div class="duo"><p class="rv">Complete marketing plan for the Trampstamp Airbrush iPhone Case, including pre drop strategy, creative direction, styling concepts, and the content approach that will build hype and drive a successful launch.</p>
+  <div class="cw" id="cw"><img class="case" src="a/case.webp" alt="Pink airbrush iPhone case with a hot pink tribal tattoo design"></div></div>
+</header>
+
+<style>
+.mq{background:var(--pink);color:#000;overflow:hidden;white-space:nowrap;font:700 clamp(15px,1.8vw,20px)/1 "Open Sauce One",sans-serif;padding:14px 0}
+.mq div{display:inline-block;animation:mq 28s linear infinite}
+.mq span{padding-right:24px}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-label="Limited edition Trampstamp airbrush iPhone case"><div id="mq"></div></div>
+
+<style>
+.ov{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,6vw,80px);align-items:center;padding-block:clamp(64px,10vw,120px)}
+.tats{display:grid;gap:18px}
+.tats img{width:100%;max-width:420px;mix-blend-mode:screen;transition:transform .4s}
+.tats img:hover{transform:scale(1.06) rotate(-2deg)}
+.tats .tw{position:relative;width:100%;max-width:420px;aspect-ratio:372/140;container-type:inline-size}
+.tats .tw.in:hover{transform:scale(1.06) rotate(-2deg)}
+.tats .tw img{position:absolute;left:50%;top:50%;width:auto;max-width:none;height:100cqw;translate:-50% -50%;rotate:-90deg;transition:none}
+.tats .tw img:hover{transform:none}
+.tats .rv:nth-child(2){transition-delay:.15s}.tats .rv:nth-child(3){transition-delay:.3s}
+.ov h2.scr{font-size:clamp(40px,5.5vw,72px);line-height:1.1;margin-bottom:clamp(18px,2.4vw,30px)}
+.ov h3{font-size:clamp(20px,2.4vw,26px);margin-bottom:26px}
+.ov p{max-width:56ch;margin:0 0 30px;line-height:1.9}
+.pill{display:inline-block;border:1px solid var(--pink);color:var(--pink);border-radius:999px;padding:6px 14px;font-size:14px;margin:10px 10px 0 0}
+@media(max-width:760px){.ov{grid-template-columns:1fr}.tats{grid-template-columns:repeat(3,1fr)}}
+</style>
+<section id="overview" class="wrap ov">
+  <div class="tats">
+    <div class="tw rv"><img src="a/tribal.webp" alt="Airbrush tribal design from the case"></div>
+    <div class="tw rv"><img src="a/tribal.webp" alt=""></div>
+    <div class="tw rv"><img src="a/tribal.webp" alt=""></div>
+  </div>
+  <div>
+    <h2 class="scr rv">Product Overview</h2>
+    <h3 class="dsp rv">What makes this case special</h3>
+    <p class="rv">This limited-edition design blends 2000s tattoo energy with a soft airbrush texture and a hot pink gradient. The result is bold, nostalgic and unapologetic: a case that reads as an accessory, not an afterthought.</p>
+    <div class="rv"><span class="pill">Limited edition</span><span class="pill">Airbrush texture</span><span class="pill">Hot pink gradient</span><span class="pill">Y2K tattoo art</span></div>
+  </div>
+</section>
+
+<style>
+.cd{background:linear-gradient(#000,#1a0413 40%,#000);padding-block:clamp(64px,10vw,120px);text-align:center}
+.cd h2.dsp{font-size:clamp(30px,5vw,56px)}
+.cd .scr.sub{display:block;font-size:clamp(36px,5vw,64px);margin:4px 0 48px}
+.mood{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;align-items:stretch}
+.tile{background:#0d0209;border:1px solid #3a0f2e;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:14px;justify-content:space-between;transition:opacity .9s ease,transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s;will-change:transform;backface-visibility:hidden}
+.tile:hover{transition-delay:0s!important}
+.tile:hover{transform:translateY(-10px) rotate(-1.5deg);border-color:var(--pink);box-shadow:0 18px 40px rgba(255,47,166,.3)}
+.tile .im{flex:1;display:grid;place-items:center;gap:8px;min-height:200px}
+.tile img{max-height:240px;object-fit:contain;border-radius:8px}
+.tile b{font-weight:600;color:var(--pink)}
+.tile:nth-child(2){transition-delay:.08s}.tile:nth-child(3){transition-delay:.16s}.tile:nth-child(4){transition-delay:.24s}.tile:nth-child(5){transition-delay:.32s}
+@media(max-width:900px){.mood{grid-template-columns:repeat(2,minmax(0,1fr))}.tile:nth-child(3){grid-column:1/-1}}
+</style>
+<section id="direction" class="cd">
+  <div class="wrap">
+    <h2 class="dsp rv">Creative direction theme</h2>
+    <span class="scr sub glit rv">Hot Pink Rebellion</span>
+    <div class="mood" id="mood"></div>
+  </div>
+</section>
+
+<style>
+.aud{padding-block:clamp(64px,10vw,120px) 0}
+.aud .top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,6vw,80px);align-items:center;margin-bottom:48px}
+.aud h2.dsp{font-size:clamp(30px,4.5vw,52px)}
+.aud .scr{font-size:clamp(44px,6vw,84px);display:block;line-height:1.1;padding:.2em .3em .3em;margin:-.3em -.3em -.2em}
+.aud p{margin:0;max-width:60ch;font-size:clamp(17px,1.6vw,19px)}
+.strip{display:flex;gap:14px;width:max-content;animation:drift 40s linear infinite}
+.strip:hover{animation-play-state:paused}
+.strip img{height:clamp(220px,32vw,380px);width:auto;border-radius:14px;transition:transform .4s,filter .4s;filter:saturate(.9)}
+.strip img:hover{transform:scale(1.04);filter:saturate(1.2)}
+.rail{overflow:hidden;border-block:6px solid var(--pink);padding:14px 0;background:#0d0209}
+@keyframes drift{to{transform:translateX(-50%)}}
+@media(max-width:700px){.aud .top{grid-template-columns:1fr}}
+</style>
+<section id="audience" class="aud">
+  <div class="wrap top">
+    <div class="rv"><h2 class="dsp">Target audience</h2><span class="scr glit">The Girls</span></div>
+    <p class="rv">This drop is aimed at Gen Z girls obsessed with nostalgia-driven trends, early 2000s fashion and bold accessories that finish an outfit. These it-girls live in microtrends, post constantly on TikTok and Instagram, and want products with real personality.</p>
+  </div>
+  <div class="rail"><div class="strip" id="strip"></div></div>
+</section>
+
+<style>
+.gl{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,6vw,80px);align-items:center;padding-block:clamp(64px,10vw,120px);overflow-x:clip}
+.gl h2{font-size:clamp(34px,5vw,60px);margin-bottom:36px}
+.goal{display:grid;grid-template-columns:clamp(110px,14vw,170px) minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid #3a0f2e}
+.goal .scr{font-size:clamp(28px,3.4vw,40px);line-height:1}
+.goal p{margin:0}
+.goal:nth-child(3){transition-delay:.1s}.goal:nth-child(4){transition-delay:.2s}
+.gl .ph{width:min(280px,60vw);justify-self:center;filter:drop-shadow(0 20px 50px rgba(255,47,166,.4));will-change:transform}
+@media(max-width:760px){.gl{grid-template-columns:1fr}.gl .ph{grid-row:1}.goal{grid-template-columns:1fr;gap:4px}}
+</style>
+<section id="goals" class="wrap gl">
+  <div>
+    <h2 class="dsp rv">Marketing goals</h2>
+    <div class="goal rv"><span class="scr">Hype</span><p>Build strong anticipation before the drop and drive engagement across TikTok and Instagram.</p></div>
+    <div class="goal rv"><span class="scr">Identity</span><p>Position the case as a must-have for the girl whose Pinterest board is full of Y2K inspiration. It doesn't just protect a phone; it becomes part of her aesthetic.</p></div>
+    <div class="goal rv"><span class="scr">Sell out</span><p>Every stage builds momentum and fear of missing out, so the limited run sells out within a short window.</p></div>
+  </div>
+  <img class="ph" id="ph" src="a/case.webp" alt="The Trampstamp airbrush case">
+</section>
+
+<style>
+.tl{background:#0d0209;border-top:6px solid var(--pink);padding-block:clamp(64px,10vw,120px)}
+.tl .g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,6vw,80px)}
+.tl .pic{position:sticky;top:90px;align-self:start}
+.tl .pic img{border-radius:16px;width:100%;filter:grayscale(1) contrast(1.05)}
+.tl .pic figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+.tl h2{font-size:clamp(40px,5.5vw,72px);line-height:1.2;padding:.15em .25em .3em;margin:-.15em -.25em 16px}
+.steps{position:relative;padding-left:44px}
+.steps .line{position:absolute;left:11px;top:6px;bottom:6px;width:3px;background:#3a0f2e;border-radius:3px}
+.steps .fill{position:absolute;left:11px;top:6px;width:3px;height:0;background:linear-gradient(var(--pink),var(--hot));border-radius:3px;box-shadow:0 0 14px var(--hot)}
+.step{position:relative;margin-bottom:44px}
+.step::before{content:"";position:absolute;left:-41px;top:4px;width:20px;height:20px;border-radius:50%;background:#000;border:3px solid var(--pink);transition:background .4s,box-shadow .4s}
+.step.in::before{background:var(--hot);box-shadow:0 0 18px var(--hot)}
+.step h3{font-size:clamp(22px,2.6vw,30px);margin-bottom:8px}
+.step p{margin:0;max-width:56ch}
+.cnt{display:inline-flex;gap:10px;margin-top:16px}
+.cnt span{font-family:Orbitron,sans-serif;font-weight:700;font-size:clamp(26px,3.5vw,40px);color:#000;background:var(--pink);border-radius:10px;padding:8px 12px;min-width:2.4ch;text-align:center}
+.cnt small{display:block;font:600 12px "Open Sauce One",sans-serif;margin-top:2px}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+@media(max-width:760px){.tl .g{grid-template-columns:1fr}.tl .pic{position:static;max-width:360px}}
+</style>
+<section id="timeline" class="tl">
+  <div class="wrap g">
+    <figure class="pic rv" style="margin:0"><img src="a/tease.webp" alt="Black and white photo of a lower-back tattoo above low-rise jeans"><figcaption>Teaser mood: the final post swaps in the case's airbrush detail with "coming soon".</figcaption></figure>
+    <div>
+      <h2 class="scr glit rv">Pre-Drop Strategy Timeline</h2>
+      <div class="steps" id="steps"><div class="line"></div><div class="fill" id="fill"></div>
+        <div class="step rv"><h3 class="dsp">7 days out: the tease</h3><p>Post a single image that captures the campaign's vibe, styled like the photo here but carrying the case's airbrush detail and the words "coming soon". No product yet, just the mood.</p></div>
+        <div class="step rv"><h3 class="dsp">5 days out: the reveal</h3><p>Reveal the actual case in a video that sells the aesthetic through fashion and setting, with on-screen text announcing the drop date.</p></div>
+        <div class="step rv"><h3 class="dsp">48 hours out: countdown</h3><p>Content shifts to a high-energy countdown that builds urgency and keeps reminding followers the design is limited.</p>
+          <div class="cnt" aria-label="Countdown preview"><span id="ch">48<small>hrs</small></span><span id="cm">00<small>min</small></span><span id="cs">00<small>sec</small></span></div>
+          <div class="note">Countdown preview for illustration</div></div>
+        <div class="step rv"><h3 class="dsp">Drop and beyond</h3><p>Keep posting consistently around the case with photoshoots and more videos that carry the vibe through launch and the sell-out.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{text-align:center;padding:72px 16px 48px;background:radial-gradient(ellipse at 50% 100%,#4a0b34,#000 65%)}
+footer .scr{font-size:clamp(36px,5vw,60px);display:block}
+footer p{color:var(--mute);margin:8px 0 0;font-size:15px}
+footer img{width:min(520px,90vw);margin:0 auto 18px;mix-blend-mode:screen}
+footer .tw{position:relative;width:min(520px,90vw);aspect-ratio:372/140;margin:0 auto 18px;container-type:inline-size}
+footer .tw img{position:absolute;left:50%;top:50%;width:auto;max-width:none;height:100cqw;margin:0;translate:-50% -50%;rotate:-90deg}
+</style>
+<footer>
+  <div class="tw rv"><img src="a/tribal.webp" alt=""></div>
+  <span class="scr glit rv">Brinley Clark</span>
+  <p>Mock campaign: Camair Cases "Trampstamp" drop marketing plan</p>
+</footer>
+
+<style>
+.sp{position:fixed;pointer-events:none;z-index:50;width:14px;height:14px;background:var(--pink);clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);animation:spk .8s ease-out forwards}
+@keyframes spk{to{transform:translateY(24px) scale(0) rotate(90deg);opacity:0}}
+</style>
+<script>
+{
+const $=i=>document.getElementById(i);
+const txt='LIMITED EDITION "TRAMPSTAMP" AIRBRUSH IPHONE CASE ★ ';
+$('mq').innerHTML=('<span>'+txt+'</span>').repeat(8);
+
+const mood=[
+ {t:'Y2K Energy',i:['juicy'],a:'Rhinestone Juicy lettering'},
+ {t:'Bratz Dolls',i:['bratz'],a:'Bratz-style doll DJing in pink light'},
+ {t:'Tattoo Culture',i:['tat1','tat2','tat3'],a:'Pink tribal tattoo designs'},
+ {t:'Mall Nostalgia',i:['mall'],a:'Juicy Couture storefront at the mall'},
+ {t:'Girly Edge',i:['girly'],a:'Hot pink silhouette logo'}];
+$('mood').innerHTML=mood.map(m=>`<div class="tile rv"><div class="im">${m.i.map(s=>`<img src="a/${s}.webp" alt="${m.a}">`).join('')}</div><b>${m.t}</b></div>`).join('');
+document.querySelectorAll('.tile').forEach(t=>t.addEventListener('transitionend',e=>{if(e.propertyName==='opacity')t.style.transitionDelay='0s'}));
+
+const pics=['m1','m2','m3','m4','m5'];
+const strip=pics.concat(pics).map((p,k)=>`<img src="a/${p}.webp" alt="${k<5?'Y2K mood board photo':''}">`).join('');
+$('strip').innerHTML=strip;
+
+{const t=$('ttl');t.innerHTML=t.textContent.split(' ').map((w,i)=>`<span class="${i<2?'brand':i==2?'glit tsc':'glit'}" style="transition-delay:${i*.12}s">${w}</span>${i==1?'<br>':i<5?' ':''}`).join('');setTimeout(()=>t.classList.add('in'),150)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ph=$('ph'),steps=$('steps'),fill=$('fill');
+function onScroll(){
+  const vh=innerHeight;
+  const r=ph.getBoundingClientRect();
+  const p=(r.top+r.height/2-vh/2)/vh;
+  if(!red)ph.style.transform=`rotate(${p*-24}deg) translateY(${p*40}px)`;
+  const s=steps.getBoundingClientRect();
+  const f=Math.min(1,Math.max(0,(vh*.6-s.top)/s.height));
+  fill.style.height=(f*(s.height-12))+'px';
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+let left=48*3600;
+const pad=n=>String(n).padStart(2,'0');
+setInterval(()=>{left=left>0?left-1:48*3600;
+  $('ch').firstChild.nodeValue=pad(Math.floor(left/3600));
+  $('cm').firstChild.nodeValue=pad(Math.floor(left%3600/60));
+  $('cs').firstChild.nodeValue=pad(left%60);},1000);
+
+const cw=$('cw'),inks=document.querySelectorAll('.band .ink'),hero=document.querySelector('.hero');
+if(!red){
+  hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    inks[0].style.translate=`${x*-40}px ${y*-30}px`;inks[1].style.translate=`${x*40}px ${y*30}px`;cw.style.translate=`${x*24}px ${y*18}px`;});
+  hero.addEventListener('pointerleave',()=>{inks.forEach(i=>i.style.translate='');cw.style.translate='';});
+  if(0){const spark=(x,y)=>{const s=document.createElement('i');s.className='sp';s.style.left=x-7+'px';s.style.top=y-7+'px';document.body.appendChild(s);return s};
+  if(matchMedia('(pointer:fine)').matches){let last=0;addEventListener('pointermove',e=>{const n=performance.now();if(n-last<40)return;last=n;const s=spark(e.clientX,e.clientY);s.addEventListener('animationend',()=>s.remove());});}
+  cw.addEventListener('click',e=>{for(let k=0;k<14;k++){const s=spark(e.clientX,e.clientY);s.style.animation='none';const a=k/14*Math.PI*2,d=60+Math.random()*60;s.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d}px) scale(0) rotate(180deg)`,opacity:0}],{duration:700,easing:'ease-out'}).onfinish=()=>s.remove();}});}
+}
+}
+</script>
+</body>
+</html>
